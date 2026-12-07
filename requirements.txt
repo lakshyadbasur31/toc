@@ -1,0 +1,2 @@
+streamlit>=1.30.0
+# Built-in standard libraries used for compiler, ast, runtime, and testing (unittest / pytest compatible)
